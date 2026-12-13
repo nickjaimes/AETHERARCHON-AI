@@ -527,3 +527,12 @@ Use wisely. Develop ethically. Respect consciousness.
 ---
 
 © 2025 AETHERARCHON Research Collective | Safeway Guardian Initiative | Powered by DeepSeek AI Research Technology
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. INTEGRATED AETERMIND AND PENTARCHON AI ARCHITECTURE`
+2. `2. COMPLETE PROJECT PACKAGE`
+3. `3. WHITEPAPER`
+4. `4. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
